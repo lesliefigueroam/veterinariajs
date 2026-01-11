@@ -1,0 +1,11 @@
+[
+  {
+    "id": 1,
+    "nombre": "Benito",
+    "edad": "2 años",
+    "tipo": "perro",
+    "color": "blanco",
+    "enfermedad": "vomitos",
+    "fechaRegistro": "10-01-2026, 9:06:40 p. m."
+  }
+]
